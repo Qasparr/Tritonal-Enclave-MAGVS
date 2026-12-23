@@ -1,0 +1,80 @@
+{
+  "Tritonal anchors 432 611 864": {
+    "anchor": 1,
+    "slots": [
+      {
+        "index13": 432,
+        "intensity8": 255
+      },
+      {
+        "index13": 611,
+        "intensity8": 192
+      },
+      {
+        "index13": 864,
+        "intensity8": 255
+      }
+    ],
+    "word64_hex": "0x86C3FC4C780360FF",
+    "word64_decimal": 9710882626902122751,
+    "bases32_reading": "AUCAGUUGGGGUCUGUCGAUUUUGCAUUGGGG",
+    "rgba16_reading": [
+      34499,
+      64588,
+      30723,
+      24831
+    ]
+  },
+  "A minor anchored": {
+    "anchor": 1,
+    "slots": [
+      {
+        "index13": 4104,
+        "intensity8": 255
+      },
+      {
+        "index13": 4097,
+        "intensity8": 192
+      },
+      {
+        "index13": 4112,
+        "intensity8": 224
+      }
+    ],
+    "word64_hex": "0xC023FE00381010E0",
+    "word64_decimal": 13845188956361068768,
+    "bases32_reading": "GUUUUAUGGGGAUUUUUGAUUCUUUCUUGAUU",
+    "rgba16_reading": [
+      49187,
+      65024,
+      14352,
+      4320
+    ]
+  },
+  "E major anchored": {
+    "anchor": 1,
+    "slots": [
+      {
+        "index13": 4112,
+        "intensity8": 255
+      },
+      {
+        "index13": 4352,
+        "intensity8": 192
+      },
+      {
+        "index13": 4128,
+        "intensity8": 224
+      }
+    ],
+    "word64_hex": "0xC043FE20181020E0",
+    "word64_decimal": 13854196292517896416,
+    "bases32_reading": "GUUUCUUGGGGAUAUUUCAUUCUUUAUUGAUU",
+    "rgba16_reading": [
+      49219,
+      65056,
+      6160,
+      8416
+    ]
+  }
+}

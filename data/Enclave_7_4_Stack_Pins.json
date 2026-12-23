@@ -1,0 +1,76 @@
+{
+  "kernel": {
+    "name": "Linux",
+    "version": "7.4",
+    "lane": "mainline, released 2026-12-20",
+    "replaces": "vendor 5.15 and ACK android17-6.18 GKI",
+    "android_patches": [
+      "binder",
+      "binderfs",
+      "dma-buf heaps",
+      "dm-verity",
+      "fs-verity",
+      "SELinux policy hooks"
+    ]
+  },
+  "aosp": {
+    "branch": "android17-qpr2-release",
+    "sdk": "37.2",
+    "api": 37,
+    "build": "Soong in tree for platform and HAL services"
+  },
+  "ndk": {
+    "signed_pin": "r30 LTS 30.0.16248370",
+    "bleeding_lane": "r31 beta1 31.0.16996043-beta1",
+    "abi": "arm64-v8a",
+    "api": 37,
+    "page_alignment": "16 KB aligned native libs"
+  },
+  "target": {
+    "soc": "Exynos 1330 s5e8535",
+    "device": "SM-A146B a14x",
+    "arch": "arm64"
+  },
+  "driver_rule": "No vendor 5.15 .ko loads on 7.4. Every SoC driver forward ported or replaced with mainline driver.",
+  "tiers": {
+    "tier0_boot_critical": [
+      "device tree s5e8535 and a14x",
+      "pinctrl",
+      "clock",
+      "power domain",
+      "SMMU IOMMU",
+      "UFS storage",
+      "PMIC and charging",
+      "thermal",
+      "cpufreq and devfreq",
+      "display DECON DSI panel",
+      "touch input",
+      "USB"
+    ],
+    "tier1_daily": [
+      "GPU kbase matched with userspace blob",
+      "audio ASoC and DSP path",
+      "camera ISP and sensors",
+      "modem link device",
+      "WiFi and Bluetooth",
+      "GNSS",
+      "fingerprint",
+      "sensor hub"
+    ],
+    "tier2_accelerators": [
+      "video codec",
+      "NPU",
+      "image signal extras"
+    ]
+  },
+  "enclave": {
+    "kernel_driver": "built in =y misc device, manifest ioctl, register, measured log",
+    "hal": "AIDL service built in AOSP Soong",
+    "engine": "same C and C++ source dual built: AOSP Android.bp and NDK CMake"
+  },
+  "lanes": [
+    "visible QEMU and AVD bring up",
+    "protected VM guest on 7.4",
+    "bare metal a14x"
+  ]
+}

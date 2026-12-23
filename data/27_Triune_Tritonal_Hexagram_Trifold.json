@@ -1,0 +1,964 @@
+{
+  "name": "27 Triune Tritonal Hexagram 8192 Trifold",
+  "tones": [
+    {
+      "tone": 1,
+      "panel": "I Mars Panel",
+      "frame": "I Root",
+      "slot": "Root",
+      "hexagram_line": 1,
+      "exact_hz": 432.0,
+      "seed13": 432,
+      "intensity8": 255,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 432,
+        "xyz": [
+          3,
+          6,
+          3
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 3,
+        "code7": 48
+      },
+      "packed_code7": 0,
+      "semitones_from_432": 0,
+      "register_bin": {
+        "bin": 0,
+        "range": [
+          0,
+          302
+        ]
+      }
+    },
+    {
+      "tone": 2,
+      "panel": "I Mars Panel",
+      "frame": "I Root",
+      "slot": "Crossing",
+      "hexagram_line": 2,
+      "exact_hz": 610.9402589451771,
+      "seed13": 611,
+      "intensity8": 192,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 611,
+        "xyz": [
+          5,
+          0,
+          6
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 4,
+        "code7": 99
+      },
+      "packed_code7": 49,
+      "semitones_from_432": 6,
+      "register_bin": {
+        "bin": 1,
+        "range": [
+          303,
+          605
+        ]
+      }
+    },
+    {
+      "tone": 3,
+      "panel": "I Mars Panel",
+      "frame": "I Root",
+      "slot": "Return",
+      "hexagram_line": 3,
+      "exact_hz": 864.0,
+      "seed13": 864,
+      "intensity8": 224,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 864,
+        "xyz": [
+          7,
+          1,
+          6
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 6,
+        "code7": 96
+      },
+      "packed_code7": 2,
+      "semitones_from_432": 12,
+      "register_bin": {
+        "bin": 2,
+        "range": [
+          606,
+          908
+        ]
+      }
+    },
+    {
+      "tone": 4,
+      "panel": "I Mars Panel",
+      "frame": "II Crossing",
+      "slot": "Root",
+      "hexagram_line": 4,
+      "exact_hz": 648.0,
+      "seed13": 648,
+      "intensity8": 224,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 648,
+        "xyz": [
+          5,
+          3,
+          10
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 5,
+        "code7": 8
+      },
+      "packed_code7": 56,
+      "semitones_from_432": 7,
+      "register_bin": {
+        "bin": 3,
+        "range": [
+          909,
+          1211
+        ]
+      }
+    },
+    {
+      "tone": 5,
+      "panel": "I Mars Panel",
+      "frame": "II Crossing",
+      "slot": "Crossing",
+      "hexagram_line": 5,
+      "exact_hz": 916.4103884177656,
+      "seed13": 916,
+      "intensity8": 176,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 916,
+        "xyz": [
+          7,
+          6,
+          3
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 7,
+        "code7": 20
+      },
+      "packed_code7": 11,
+      "semitones_from_432": 13,
+      "register_bin": {
+        "bin": 4,
+        "range": [
+          1212,
+          1514
+        ]
+      }
+    },
+    {
+      "tone": 6,
+      "panel": "I Mars Panel",
+      "frame": "II Crossing",
+      "slot": "Return",
+      "hexagram_line": 6,
+      "exact_hz": 1296.0,
+      "seed13": 1296,
+      "intensity8": 208,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 1296,
+        "xyz": [
+          10,
+          7,
+          9
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 10,
+        "code7": 16
+      },
+      "packed_code7": 58,
+      "semitones_from_432": 19,
+      "register_bin": {
+        "bin": 5,
+        "range": [
+          1515,
+          1817
+        ]
+      }
+    },
+    {
+      "tone": 7,
+      "panel": "I Mars Panel",
+      "frame": "III Seal",
+      "slot": "Root",
+      "hexagram_line": null,
+      "exact_hz": 972.0,
+      "seed13": 972,
+      "intensity8": 208,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 972,
+        "xyz": [
+          8,
+          0,
+          4
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 7,
+        "code7": 76
+      },
+      "packed_code7": 18,
+      "semitones_from_432": 14,
+      "register_bin": {
+        "bin": 6,
+        "range": [
+          1818,
+          2120
+        ]
+      }
+    },
+    {
+      "tone": 8,
+      "panel": "I Mars Panel",
+      "frame": "III Seal",
+      "slot": "Crossing",
+      "hexagram_line": null,
+      "exact_hz": 1374.6155826266486,
+      "seed13": 1375,
+      "intensity8": 160,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 44,
+        "xyz": [
+          0,
+          4,
+          0
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 10,
+        "code7": 95
+      },
+      "packed_code7": 67,
+      "semitones_from_432": 20,
+      "register_bin": {
+        "bin": 7,
+        "range": [
+          2121,
+          2423
+        ]
+      }
+    },
+    {
+      "tone": 9,
+      "panel": "I Mars Panel",
+      "frame": "III Seal",
+      "slot": "Return",
+      "hexagram_line": null,
+      "exact_hz": 1944.0,
+      "seed13": 1944,
+      "intensity8": 255,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 613,
+        "xyz": [
+          5,
+          0,
+          8
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 15,
+        "code7": 24
+      },
+      "packed_code7": 20,
+      "semitones_from_432": 26,
+      "register_bin": {
+        "bin": 8,
+        "range": [
+          2424,
+          2726
+        ]
+      }
+    },
+    {
+      "tone": 10,
+      "panel": "II Centre Panel",
+      "frame": "I Root",
+      "slot": "Root",
+      "hexagram_line": 1,
+      "exact_hz": 648.0,
+      "seed13": 648,
+      "intensity8": 230,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 648,
+        "xyz": [
+          5,
+          3,
+          10
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 5,
+        "code7": 8
+      },
+      "packed_code7": 56,
+      "semitones_from_432": 7,
+      "register_bin": {
+        "bin": 9,
+        "range": [
+          2727,
+          3029
+        ]
+      }
+    },
+    {
+      "tone": 11,
+      "panel": "II Centre Panel",
+      "frame": "I Root",
+      "slot": "Crossing",
+      "hexagram_line": 2,
+      "exact_hz": 916.4103884177656,
+      "seed13": 916,
+      "intensity8": 173,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 916,
+        "xyz": [
+          7,
+          6,
+          3
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 7,
+        "code7": 20
+      },
+      "packed_code7": 11,
+      "semitones_from_432": 13,
+      "register_bin": {
+        "bin": 10,
+        "range": [
+          3030,
+          3332
+        ]
+      }
+    },
+    {
+      "tone": 12,
+      "panel": "II Centre Panel",
+      "frame": "I Root",
+      "slot": "Return",
+      "hexagram_line": 3,
+      "exact_hz": 1296.0,
+      "seed13": 1296,
+      "intensity8": 202,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 1296,
+        "xyz": [
+          10,
+          7,
+          9
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 10,
+        "code7": 16
+      },
+      "packed_code7": 58,
+      "semitones_from_432": 19,
+      "register_bin": {
+        "bin": 11,
+        "range": [
+          3333,
+          3635
+        ]
+      }
+    },
+    {
+      "tone": 13,
+      "panel": "II Centre Panel",
+      "frame": "II Crossing",
+      "slot": "Root",
+      "hexagram_line": 4,
+      "exact_hz": 972.0,
+      "seed13": 972,
+      "intensity8": 202,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 972,
+        "xyz": [
+          8,
+          0,
+          4
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 7,
+        "code7": 76
+      },
+      "packed_code7": 18,
+      "semitones_from_432": 14,
+      "register_bin": {
+        "bin": 12,
+        "range": [
+          3636,
+          3938
+        ]
+      }
+    },
+    {
+      "tone": 14,
+      "panel": "II Centre Panel",
+      "frame": "II Crossing",
+      "slot": "Crossing",
+      "hexagram_line": 5,
+      "exact_hz": 1374.6155826266486,
+      "seed13": 1375,
+      "intensity8": 158,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 44,
+        "xyz": [
+          0,
+          4,
+          0
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 10,
+        "code7": 95
+      },
+      "packed_code7": 67,
+      "semitones_from_432": 20,
+      "register_bin": {
+        "bin": 13,
+        "range": [
+          3939,
+          4241
+        ]
+      }
+    },
+    {
+      "tone": 15,
+      "panel": "II Centre Panel",
+      "frame": "II Crossing",
+      "slot": "Return",
+      "hexagram_line": 6,
+      "exact_hz": 1944.0,
+      "seed13": 1944,
+      "intensity8": 187,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 613,
+        "xyz": [
+          5,
+          0,
+          8
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 15,
+        "code7": 24
+      },
+      "packed_code7": 20,
+      "semitones_from_432": 26,
+      "register_bin": {
+        "bin": 14,
+        "range": [
+          4242,
+          4544
+        ]
+      }
+    },
+    {
+      "tone": 16,
+      "panel": "II Centre Panel",
+      "frame": "III Seal",
+      "slot": "Root",
+      "hexagram_line": null,
+      "exact_hz": 1458.0,
+      "seed13": 1458,
+      "intensity8": 187,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 127,
+        "xyz": [
+          1,
+          0,
+          6
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 11,
+        "code7": 50
+      },
+      "packed_code7": 74,
+      "semitones_from_432": 21,
+      "register_bin": {
+        "bin": 15,
+        "range": [
+          4545,
+          4847
+        ]
+      }
+    },
+    {
+      "tone": 17,
+      "panel": "II Centre Panel",
+      "frame": "III Seal",
+      "slot": "Crossing",
+      "hexagram_line": null,
+      "exact_hz": 2061.923373939973,
+      "seed13": 2062,
+      "intensity8": 144,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 731,
+        "xyz": [
+          6,
+          0,
+          5
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 16,
+        "code7": 14
+      },
+      "packed_code7": 29,
+      "semitones_from_432": 27,
+      "register_bin": {
+        "bin": 16,
+        "range": [
+          4848,
+          5150
+        ]
+      }
+    },
+    {
+      "tone": 18,
+      "panel": "II Centre Panel",
+      "frame": "III Seal",
+      "slot": "Return",
+      "hexagram_line": null,
+      "exact_hz": 2916.0,
+      "seed13": 2916,
+      "intensity8": 230,
+      "cube": {
+        "anchor": 0,
+        "stratum": 2,
+        "cell": 254,
+        "xyz": [
+          2,
+          1,
+          1
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 22,
+        "code7": 100
+      },
+      "packed_code7": 76,
+      "semitones_from_432": 33,
+      "register_bin": {
+        "bin": 17,
+        "range": [
+          5151,
+          5453
+        ]
+      }
+    },
+    {
+      "tone": 19,
+      "panel": "III Pallor Panel",
+      "frame": "I Root",
+      "slot": "Root",
+      "hexagram_line": 1,
+      "exact_hz": 972.0,
+      "seed13": 972,
+      "intensity8": 204,
+      "cube": {
+        "anchor": 0,
+        "stratum": 0,
+        "cell": 972,
+        "xyz": [
+          8,
+          0,
+          4
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 7,
+        "code7": 76
+      },
+      "packed_code7": 18,
+      "semitones_from_432": 14,
+      "register_bin": {
+        "bin": 18,
+        "range": [
+          5454,
+          5756
+        ]
+      }
+    },
+    {
+      "tone": 20,
+      "panel": "III Pallor Panel",
+      "frame": "I Root",
+      "slot": "Crossing",
+      "hexagram_line": 2,
+      "exact_hz": 1374.6155826266486,
+      "seed13": 1375,
+      "intensity8": 154,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 44,
+        "xyz": [
+          0,
+          4,
+          0
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 10,
+        "code7": 95
+      },
+      "packed_code7": 67,
+      "semitones_from_432": 20,
+      "register_bin": {
+        "bin": 19,
+        "range": [
+          5757,
+          6059
+        ]
+      }
+    },
+    {
+      "tone": 21,
+      "panel": "III Pallor Panel",
+      "frame": "I Root",
+      "slot": "Return",
+      "hexagram_line": 3,
+      "exact_hz": 1944.0,
+      "seed13": 1944,
+      "intensity8": 179,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 613,
+        "xyz": [
+          5,
+          0,
+          8
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 15,
+        "code7": 24
+      },
+      "packed_code7": 20,
+      "semitones_from_432": 26,
+      "register_bin": {
+        "bin": 20,
+        "range": [
+          6060,
+          6362
+        ]
+      }
+    },
+    {
+      "tone": 22,
+      "panel": "III Pallor Panel",
+      "frame": "II Crossing",
+      "slot": "Root",
+      "hexagram_line": 4,
+      "exact_hz": 1458.0,
+      "seed13": 1458,
+      "intensity8": 179,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 127,
+        "xyz": [
+          1,
+          0,
+          6
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 11,
+        "code7": 50
+      },
+      "packed_code7": 74,
+      "semitones_from_432": 21,
+      "register_bin": {
+        "bin": 21,
+        "range": [
+          6363,
+          6665
+        ]
+      }
+    },
+    {
+      "tone": 23,
+      "panel": "III Pallor Panel",
+      "frame": "II Crossing",
+      "slot": "Crossing",
+      "hexagram_line": 5,
+      "exact_hz": 2061.923373939973,
+      "seed13": 2062,
+      "intensity8": 141,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 731,
+        "xyz": [
+          6,
+          0,
+          5
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 16,
+        "code7": 14
+      },
+      "packed_code7": 29,
+      "semitones_from_432": 27,
+      "register_bin": {
+        "bin": 22,
+        "range": [
+          6666,
+          6968
+        ]
+      }
+    },
+    {
+      "tone": 24,
+      "panel": "III Pallor Panel",
+      "frame": "II Crossing",
+      "slot": "Return",
+      "hexagram_line": 6,
+      "exact_hz": 2916.0,
+      "seed13": 2916,
+      "intensity8": 166,
+      "cube": {
+        "anchor": 0,
+        "stratum": 2,
+        "cell": 254,
+        "xyz": [
+          2,
+          1,
+          1
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 22,
+        "code7": 100
+      },
+      "packed_code7": 76,
+      "semitones_from_432": 33,
+      "register_bin": {
+        "bin": 23,
+        "range": [
+          6969,
+          7271
+        ]
+      }
+    },
+    {
+      "tone": 25,
+      "panel": "III Pallor Panel",
+      "frame": "III Seal",
+      "slot": "Root",
+      "hexagram_line": null,
+      "exact_hz": 2187.0,
+      "seed13": 2187,
+      "intensity8": 166,
+      "cube": {
+        "anchor": 0,
+        "stratum": 1,
+        "cell": 856,
+        "xyz": [
+          7,
+          0,
+          9
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 17,
+        "code7": 11
+      },
+      "packed_code7": 36,
+      "semitones_from_432": 28,
+      "register_bin": {
+        "bin": 24,
+        "range": [
+          7272,
+          7574
+        ]
+      }
+    },
+    {
+      "tone": 26,
+      "panel": "III Pallor Panel",
+      "frame": "III Seal",
+      "slot": "Crossing",
+      "hexagram_line": null,
+      "exact_hz": 3092.885060909959,
+      "seed13": 3093,
+      "intensity8": 128,
+      "cube": {
+        "anchor": 0,
+        "stratum": 2,
+        "cell": 431,
+        "xyz": [
+          3,
+          6,
+          2
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 24,
+        "code7": 21
+      },
+      "packed_code7": 85,
+      "semitones_from_432": 34,
+      "register_bin": {
+        "bin": 25,
+        "range": [
+          7575,
+          7877
+        ]
+      }
+    },
+    {
+      "tone": 27,
+      "panel": "III Pallor Panel",
+      "frame": "III Seal",
+      "slot": "Return",
+      "hexagram_line": null,
+      "exact_hz": 4374.0,
+      "seed13": 4374,
+      "intensity8": 255,
+      "cube": {
+        "anchor": 1,
+        "stratum": 0,
+        "cell": 278,
+        "xyz": [
+          2,
+          3,
+          3
+        ]
+      },
+      "seed_overlay": {
+        "hexagram6": 34,
+        "code7": 22
+      },
+      "packed_code7": 38,
+      "semitones_from_432": 40,
+      "register_bin": {
+        "bin": 26,
+        "range": [
+          7878,
+          8180
+        ]
+      }
+    }
+  ],
+  "archive9_frames64": [
+    "0x86C3FC4C780360E0",
+    "0x8A238072960510D0",
+    "0x8F3340ABF40798FF",
+    "0x8A23987295A510CA",
+    "0x8F3328ABF3C798BB",
+    "0x96CAED01D20B64E6",
+    "0x8F3330ABF34798B3",
+    "0x96CACD01D1AB64A6",
+    "0xA22E9982B01116FF"
+  ],
+  "archive_bits": 576,
+  "performance3_packed64": [
+    "0x806209C0B744A194",
+    "0xB816E89432928ECC",
+    "0x92865251D9892AA6"
+  ],
+  "performance_bits": 192,
+  "distinct_pitch_seeds": [
+    432,
+    611,
+    648,
+    864,
+    916,
+    972,
+    1296,
+    1375,
+    1458,
+    1944,
+    2062,
+    2187,
+    2916,
+    3093,
+    4374
+  ],
+  "seam_seeds": {
+    "648": 2,
+    "916": 2,
+    "972": 3,
+    "1296": 2,
+    "1375": 3,
+    "1458": 2,
+    "1944": 3,
+    "2062": 2,
+    "2916": 2
+  },
+  "register_partition": {
+    "bins": 27,
+    "bin_size": 303,
+    "anchor_remainder": [
+      8181,
+      8191
+    ],
+    "remainder_count": 11
+  },
+  "hexagram_form": {
+    "lines_bottom_up": [
+      "Root solid",
+      "Crossing changing",
+      "Return broken",
+      "Root solid",
+      "Crossing changing",
+      "Return broken"
+    ],
+    "ternary_value_bottom_up": 588,
+    "ternary_state_space": 729
+  },
+  "seed_overlay": "seed13 = hexagram6 high bits + code7 low bits, 64 x 128 = 8192"
+}

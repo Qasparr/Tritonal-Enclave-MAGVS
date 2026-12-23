@@ -1,0 +1,63 @@
+{
+  "stack": "Linux 7.4 + AOSP 17 QPR2 + NDK r30 LTS",
+  "kon77": {
+    "role": "Kon 77 (KY) Enclave identity and seal layer",
+    "carries": [
+      "BTRUFS",
+      "Tor",
+      "$QIRA"
+    ]
+  },
+  "btrufs": {
+    "definition": "Btrfs core on UFS plus House pool, snapshot, and measured manifest layer",
+    "placement": "dedicated Enclave volume, userdata stays F2FS with file based encryption",
+    "subvolumes": [
+      "@enclave",
+      "@kon77",
+      "@qira-ledger",
+      "@resonantia",
+      "@pool",
+      "@snapshots"
+    ],
+    "encryption": "dm-crypt volume key held through keystore and TEE path",
+    "kernel": [
+      "CONFIG_BTRFS_FS=y",
+      "CONFIG_BTRFS_FS_POSIX_ACL=y"
+    ]
+  },
+  "tor": {
+    "role": "native arm64 tor daemon service",
+    "interfaces": [
+      "SOCKS5 127.0.0.1:9050",
+      "DNSPort local",
+      "onion service for Enclave node sync"
+    ],
+    "scope": "Enclave UID namespace transparent proxy by nftables, whole device only by explicit switch",
+    "kernel": [
+      "CONFIG_NF_TABLES=y",
+      "CONFIG_NFT_TPROXY=y",
+      "CONFIG_TUN=y"
+    ]
+  },
+  "qira": {
+    "symbol": "$QIRA",
+    "supply_cap": "49M",
+    "daemon": "qira-pool-daemon",
+    "metrics": [
+      "qira_supply_total",
+      "qira_staked",
+      "qira_resonantia_fees",
+      "qira_twin_synergy_bandwidth"
+    ],
+    "ledger": "append only ledger on BTRUFS @qira-ledger, snapshot sealed",
+    "sync": "Tor onion service between Enclave nodes",
+    "signing": "Grandmaster keyring signs pool transactions",
+    "scope": "Enclave pool accounting and settlement first, external bridge only if added later"
+  },
+  "services": [
+    "btrufs-mount",
+    "tor-enclave",
+    "qira-pool-daemon",
+    "kon77-seal"
+  ]
+}

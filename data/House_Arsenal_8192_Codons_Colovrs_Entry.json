@@ -1,0 +1,44 @@
+{
+  "name": "8192 Codons Colovrs Register",
+  "house_name": "Tridecim Codon Colovr Register 8192",
+  "version": "1.0",
+  "status": "BUILT arithmetic / HELD correspondence",
+  "core": {
+    "entries": 8192,
+    "bits_per_entry": 13,
+    "codon_form": "1 gate bit + 6 bases x 2 bits",
+    "base_order": "U=00 C=01 A=10 G=11",
+    "colovr_form": "R4 G5 B4, 16x32x16 grid",
+    "scaling_8bit": "R8=R4*17, G8=round(G5*255/31), B8=B4*17"
+  },
+  "256bit_forms": {
+    "sparse": "index << 243, reversible",
+    "structured": "64-bit block [index13|R16|G16|B16|000] repeated x4, reversible with redundancy",
+    "fingerprint": "SHA256 of 'gate:codon:index', one-way, low-entropy dictionary of 8192"
+  },
+  "functions": [
+    "index_to_codon",
+    "codon_to_index",
+    "index_to_colovr",
+    "colovr_to_index",
+    "index_to_256bit",
+    "plate_render_128x64",
+    "register_audit"
+  ],
+  "limits": [
+    "13 bits entropy, NOT a key, password, or secret",
+    "expanded register, NOT standard biological codon",
+    "8192 sRGB grid points, NOT full sRGB or spectral color",
+    "color must not be sole identifier, pair with index/codon text"
+  ],
+  "files": {
+    "8192_Codons_Colovrs_256bit_Register.csv": {
+      "bytes": 2225705,
+      "sha256": "ae1604f5a6d23dbcd853f76d668692e17a73aae9c8e6c9afe280945004c6e4d4"
+    },
+    "8192_Codons_Colovrs_Plate_128x64.png": {
+      "bytes": 4016,
+      "sha256": "d4c07ba990ee0546a43a526e2d9f7500c1e0a2d004d4b7e99bbfe173aa143827"
+    }
+  }
+}

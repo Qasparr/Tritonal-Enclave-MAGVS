@@ -1,0 +1,78 @@
+{
+  "dns": {
+    "domain": "axone.me",
+    "model": "split horizon",
+    "views": {
+      "host": "axone.me and bleats.axone.me to 127.0.0.1",
+      "guest_lan": "10.77.0.0/24 br-axoneme",
+      "public": "registrar zone, only public records"
+    },
+    "resolver": "CoreDNS in L1 Enclave pVM",
+    "listeners": [
+      "53 bridge and LAN",
+      "853 DoT dns.axone.me",
+      "DoH local"
+    ],
+    "android": "AOSP build pins Private DNS hostname dns.axone.me and resolver address in netd config to avoid bootstrap lookup"
+  },
+  "layers": [
+    {
+      "layer": "L0",
+      "name": "Bare metal host",
+      "runs": "Linux 7.4, AOSP 17, drivers, Resonantia realtime audio"
+    },
+    {
+      "layer": "L1",
+      "name": "Enclave pVM",
+      "runs": "Kon77, BTRUFS, Tor, $QIRA, CoreDNS"
+    },
+    {
+      "layer": "L2",
+      "name": "Service guests",
+      "runs": "mail, web, git, NAS pool, Prometheus tower, media"
+    },
+    {
+      "layer": "L3",
+      "name": "Test guests",
+      "runs": "visible AVD and app sandboxes"
+    }
+  ],
+  "self_hosting": {
+    "on_device": [
+      "internal DNS",
+      "web and Bleats",
+      "git",
+      "NAS and BTRUFS pool",
+      "Tor onion services",
+      "Prometheus tower",
+      "media library LAN",
+      "backup snapshots",
+      "DAW render queue"
+    ],
+    "partial": [
+      "public web by Tor onion or tunnel",
+      "mail receive and store",
+      "chat and sync for House nodes"
+    ],
+    "relay_needed": [
+      "direct SMTP sending",
+      "public authoritative DNS",
+      "high traffic clearnet hosting"
+    ]
+  },
+  "resonantia": {
+    "placement": "L0 host for realtime latency, render queue in L2",
+    "ndk_modules": [
+      "libresonantia_engine.so DSP NEON",
+      "autotune and pitch",
+      "Equilibrivm EQ",
+      "spatial and binaural",
+      "mastering chain",
+      "stem split and karaoke",
+      "tagger ID3v4",
+      "visualizer Vulkan"
+    ],
+    "audio": "Oboe over AAudio, 48000 Hz, exclusive low latency, MMAP path",
+    "master": "64-bit float mix bus, 48-bit master lane, 32-bit float fallback, 48 kHz QVBR 320 delivery"
+  }
+}

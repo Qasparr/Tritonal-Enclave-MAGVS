@@ -1,0 +1,19 @@
+# CoreDNS in L1 Enclave pVM, bridge and LAN only for plain DNS
+axone.me:53 {
+    file /etc/coredns/axone.me.internal.zone
+    log
+    errors
+}
+.:53 {
+    forward . tls://1.1.1.1 tls://9.9.9.9 {
+        tls_servername cloudflare-dns.com
+        health_check 5s
+    }
+    cache 300
+    log
+}
+# DoT listener for Android Private DNS hostname dns.axone.me
+tls://.:853 {
+    tls /etc/coredns/dns.axone.me.crt /etc/coredns/dns.axone.me.key
+    forward . 127.0.0.1:53
+}

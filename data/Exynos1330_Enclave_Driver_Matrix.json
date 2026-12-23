@@ -1,0 +1,69 @@
+{
+  "target": "Exynos 1330 s5e8535, SM-A146B a14x",
+  "driver_matrix": [
+    {
+      "domain": "Boot, Knox, TEE, modem firmware",
+      "action": "KEEP VENDOR",
+      "note": "Official signed packages only. Enclave reads state."
+    },
+    {
+      "domain": "Kernel core 5.15 GKI line",
+      "action": "UPDATE AUDIT",
+      "note": "Security backports. Module ABI must match exact build."
+    },
+    {
+      "domain": "SoC drivers: clock, UFS, display, audio",
+      "action": "KEEP + AUDIT",
+      "note": "Vendor modules. Re-verify on every firmware base."
+    },
+    {
+      "domain": "Mali-G68 GPU kernel + userspace",
+      "action": "UPDATE AS PAIR",
+      "note": "Kernel driver and Vulkan/OpenGL blobs version-locked."
+    },
+    {
+      "domain": "Audio HAL and policy",
+      "action": "ADAPTER UPDATE",
+      "note": "Resonantia above HAL. 48 kHz path, effects, routing."
+    },
+    {
+      "domain": "Display composer HAL",
+      "action": "ADAPTER UPDATE",
+      "note": "Colovr above composer. Panel timing stays vendor."
+    },
+    {
+      "domain": "Camera, sensors, radio, fingerprint HALs",
+      "action": "KEEP BLOBS",
+      "note": "Compatibility shims only when framework API moves."
+    },
+    {
+      "domain": "Enclave misc driver",
+      "action": "NEW, PATH B",
+      "note": "Manifest ioctl, register, measured log. Custom kernel only."
+    },
+    {
+      "domain": "Enclave AIDL HAL service",
+      "action": "NEW",
+      "note": "Vendor service interface, SELinux policy, VINTF entry."
+    },
+    {
+      "domain": "Bleats OS service and store",
+      "action": "NEW",
+      "note": "Scalar Vector Matrix engine in userspace."
+    }
+  ],
+  "paths": {
+    "A_locked": "Userspace control layer via public APIs. No new kernel driver.",
+    "B_custom_kernel": "Enclave module in vendor_dlkm, built against exact kernel ABI.",
+    "C_vendor_integration": "Full HAL and driver integration with vendor source and signing."
+  },
+  "reaudit_triggers": [
+    "firmware base change",
+    "kernel version change",
+    "HAL AIDL version change",
+    "blob hash change",
+    "SELinux policy change",
+    "audio policy change",
+    "composer version change"
+  ]
+}

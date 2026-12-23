@@ -1,0 +1,207 @@
+{
+  "name": "Enn Tritonal Triune Flow",
+  "tones": [
+    {
+      "tone": 1,
+      "frame": "I Root",
+      "slot": "Root",
+      "seed13": 432,
+      "intensity8": 255,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          3,
+          6,
+          3
+        ]
+      },
+      "exact_hz": 432
+    },
+    {
+      "tone": 2,
+      "frame": "I Root",
+      "slot": "Crossing",
+      "seed13": 611,
+      "intensity8": 192,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          5,
+          0,
+          6
+        ]
+      },
+      "exact_hz": 610.9402589451771
+    },
+    {
+      "tone": 3,
+      "frame": "I Root",
+      "slot": "Return",
+      "seed13": 864,
+      "intensity8": 224,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          7,
+          1,
+          6
+        ]
+      },
+      "exact_hz": 864
+    },
+    {
+      "tone": 4,
+      "frame": "II Crossing",
+      "slot": "Root",
+      "seed13": 648,
+      "intensity8": 224,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          5,
+          3,
+          10
+        ]
+      },
+      "exact_hz": 648
+    },
+    {
+      "tone": 5,
+      "frame": "II Crossing",
+      "slot": "Crossing",
+      "seed13": 916,
+      "intensity8": 176,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          7,
+          6,
+          3
+        ]
+      },
+      "exact_hz": 916.4103884177656
+    },
+    {
+      "tone": 6,
+      "frame": "II Crossing",
+      "slot": "Return",
+      "seed13": 1296,
+      "intensity8": 208,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          10,
+          7,
+          9
+        ]
+      },
+      "exact_hz": 1296
+    },
+    {
+      "tone": 7,
+      "frame": "III Return",
+      "slot": "Root",
+      "seed13": 972,
+      "intensity8": 208,
+      "cube": {
+        "anchor": 0,
+        "q": 0,
+        "xyz": [
+          8,
+          0,
+          4
+        ]
+      },
+      "exact_hz": 972
+    },
+    {
+      "tone": 8,
+      "frame": "III Return",
+      "slot": "Crossing",
+      "seed13": 1375,
+      "intensity8": 160,
+      "cube": {
+        "anchor": 0,
+        "q": 1,
+        "xyz": [
+          0,
+          4,
+          0
+        ]
+      },
+      "exact_hz": 1374.6155826266486
+    },
+    {
+      "tone": 9,
+      "frame": "III Return",
+      "slot": "Return",
+      "seed13": 1944,
+      "intensity8": 255,
+      "cube": {
+        "anchor": 0,
+        "q": 1,
+        "xyz": [
+          5,
+          0,
+          8
+        ]
+      },
+      "exact_hz": 1944
+    }
+  ],
+  "flow192_words64": [
+    "0x86C3FC4C780360E0",
+    "0x8A238072960510D0",
+    "0x8F3340ABF40798FF"
+  ],
+  "packed64": {
+    "layout": "anchor1 + 9 x [pitch4|octave2|quality1]",
+    "codes": [
+      0,
+      49,
+      2,
+      56,
+      11,
+      58,
+      18,
+      67,
+      20
+    ],
+    "word": "0x806209C0B744A194"
+  },
+  "flow_orders": {
+    "linear": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "column": [
+      1,
+      4,
+      7,
+      2,
+      5,
+      8,
+      3,
+      6,
+      9
+    ],
+    "diagonal_anchor": [
+      1,
+      5,
+      9
+    ]
+  }
+}

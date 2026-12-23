@@ -1,0 +1,36 @@
+{
+  "roadrunner_avd": {
+    "role": "Operator dial switchboard, virtual network controller, line switchboard NIC controller",
+    "placement": "L2 service guest on br-axoneme, 10.77.0.18, roadrunner.axone.me",
+    "lines": [
+      "dns",
+      "mail",
+      "web bleats",
+      "git",
+      "qira",
+      "tor",
+      "nas pool",
+      "resonantia render",
+      "tower prometheus",
+      "vnc private"
+    ],
+    "telemetry": {
+      "collector": "Roadrunner AVD",
+      "transport": "vsock from L0 host agent, virtio net counters, nftables counters",
+      "sources": [
+        "CPU and thermal",
+        "battery and power",
+        "UFS and BTRUFS pool",
+        "network per line",
+        "DNS queries local only",
+        "Tor circuit health",
+        "$QIRA pool metrics",
+        "Resonantia latency and xruns",
+        "guest health L1 L2 L3"
+      ],
+      "store": "Prometheus tower.axone.me:9090, BTRUFS @telemetry snapshots",
+      "rule": "Telemetry stays on device, signed, no third party export. Export only by explicit switch over Tor."
+    },
+    "limit": "Guest cannot see host hardware directly. L0 host agent exports counters over vsock. Protected VM isolation stays intact."
+  }
+}
